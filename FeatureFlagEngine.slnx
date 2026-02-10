@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Readme.md" />
+  </Folder>
+  <Project Path="FeatureFlag.Api/FeatureFlag.Api.csproj" />
+  <Project Path="FeatureFlag.Core/FeatureFlag.Core.csproj" />
+  <Project Path="FeatureFlag.Tests/FeatureFlag.Tests.csproj" />
+</Solution>
